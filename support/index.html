@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Walk or Die</title>
+<meta name="description" content="Help and support for the Walk or Die iOS app.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #16181d;
+    --muted: #5c6270;
+    --rule: #e3e6ec;
+    --accent: #e03131;
+    --card: #f6f7f9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d0e11;
+      --fg: #e9ebef;
+      --muted: #9aa1af;
+      --rule: #24262d;
+      --accent: #ff4d4d;
+      --card: #15171c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 28px; margin-bottom: 36px; }
+  .brand {
+    font-size: 13px; font-weight: 700; letter-spacing: .18em;
+    text-transform: uppercase; color: var(--accent); margin: 0 0 12px;
+  }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 10px; letter-spacing: -.02em; }
+  .dates { color: var(--muted); font-size: 14px; margin: 0; }
+  h2 { font-size: 21px; margin: 44px 0 14px; letter-spacing: -.01em; }
+  h3 { font-size: 17px; margin: 26px 0 6px; }
+  p, li { color: var(--fg); }
+  .lead { font-size: 18px; }
+  ul, ol { padding-left: 22px; }
+  li { margin: 8px 0; }
+  a { color: var(--accent); }
+  strong { font-weight: 650; }
+  .callout {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin: 28px 0;
+  }
+  .callout p { margin: 0; }
+  .callout p + p { margin-top: 10px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 16px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 650; color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .04em; }
+  .tablewrap { overflow-x: auto; }
+  footer {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="brand">Walk or Die</p>
+  <h1>Support</h1>
+  <p class="dates">Last updated 18 August 2026</p>
+</header>
+
+<p class="lead">Walk or Die turns your daily walk into a chase. Miss your target and the Reaper closes in. Everything below covers the questions that come up most — if yours isn't here, email <!--email_off--><a href="mailto:support@walkordie.app">support@walkordie.app</a><!--/email_off-->.</p>
+
+<h2>Getting started</h2>
+<p>There is no account to create and nothing to sign in to. Open the app, choose your walker, set your daily pace, and start walking.</p>
+<p>The app needs three permissions to work properly:</p>
+<ul>
+  <li><strong>Motion &amp; Fitness</strong> — required. This is how your steps are counted. Without it the game cannot function.</li>
+  <li><strong>Location</strong> — strongly recommended. It is used only to keep the app awake while your screen is locked, so your walk keeps counting in your pocket. Your position is never recorded or transmitted.</li>
+  <li><strong>Notifications</strong> — optional. Used for your daily reminder.</li>
+</ul>
+<p>If you declined one during setup, you can grant it later in iOS <strong>Settings → Walk or Die</strong>.</p>
+
+<h2>My steps aren't counting</h2>
+<p>This is almost always one of the following, in order of likelihood:</p>
+<ol>
+  <li><strong>Motion &amp; Fitness is off.</strong> Check iOS Settings → Walk or Die → Motion &amp; Fitness. Also check Settings → Privacy &amp; Security → Motion &amp; Fitness → Fitness Tracking is on at the system level.</li>
+  <li><strong>You aren't carrying the phone.</strong> Steps come from the iPhone's own motion sensor. A walk with the phone left on a desk registers nothing.</li>
+  <li><strong>Location permission was declined and the screen locked.</strong> iOS suspends apps whose screen is locked. Granting location lets the app stay awake so the walk keeps counting.</li>
+  <li><strong>Low Power Mode.</strong> It can restrict background activity. Try a walk with it off to compare.</li>
+</ol>
+<p>A walk needs at least <strong>1,000 steps</strong> to count as completed. Anything below that is treated as not walked.</p>
+
+<h2>Subscriptions</h2>
+<p>Walk or Die is free to play. A subscription unlocks the full game:</p>
+<div class="tablewrap">
+<table>
+  <tr><th>Feature</th><th>What it does</th></tr>
+  <tr><td>Faster pace targets</td><td>Survival, Relentless and Elite Walker difficulty above the free Newbie and The Walk tiers</td></tr>
+  <tr><td>Walk goals</td><td>Set a step target or a timer for any individual walk</td></tr>
+  <tr><td>The Ledger</td><td>Weekly health debrief — distance, calories, your progress against the WHO activity guideline, with sources</td></tr>
+  <tr><td>Limbo</td><td>Freeze your streak and Life Tokens for travel or illness. A 30-day cooldown applies after you leave.</td></tr>
+</table>
+</div>
+
+<h3>The free trial</h3>
+<p>All plans start with <strong>7 days free</strong>. Nothing is charged on the day you subscribe. If you cancel before day 7 you are never billed. If you don't cancel, the plan renews automatically at the price shown when you signed up.</p>
+
+<h3>Managing or cancelling</h3>
+<p>Subscriptions are billed by Apple, not by us, so they are managed in iOS Settings — we have no ability to cancel one on your behalf.</p>
+<ol>
+  <li>Open <strong>Settings</strong> on your iPhone</li>
+  <li>Tap your name at the top</li>
+  <li>Tap <strong>Subscriptions</strong></li>
+  <li>Select <strong>Walk or Die</strong>, then cancel or change plan</li>
+</ol>
+<p>Cancelling stops the next renewal. You keep premium access until the current period ends.</p>
+
+<h3>Restoring a purchase</h3>
+<p>If you reinstalled the app or moved to a new iPhone, open any paywall in the app and tap <strong>Already purchased?</strong> or <strong>Restore purchase</strong>. Make sure you are signed in with the same Apple Account that bought the subscription.</p>
+
+<h3>Refunds</h3>
+<p>Refunds are handled entirely by Apple. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. We cannot issue refunds ourselves.</p>
+
+<h2>Your progress and your data</h2>
+<div class="callout">
+  <p><strong>Everything is stored on your device only.</strong> Walk or Die has no accounts and no servers holding your game data. That keeps the app private and free of sign-ups, but it has one consequence worth knowing.</p>
+  <p><strong>Deleting the app erases your streak, Life Tokens, rank and walk history permanently</strong>, and there is no way for us to restore it. Progress does not transfer to a new phone. Your <em>subscription</em> does transfer — that lives with your Apple Account and can be restored.</p>
+</div>
+<p>What the app does with permissions and what our payments provider receives is set out in full in the <a href="../privacy/">Privacy Policy</a>.</p>
+
+<h2>Widget and Live Activity</h2>
+<p>Add the widget by long-pressing your home screen, tapping <strong>+</strong>, and searching for Walk or Die. If it shows stale numbers, open the app once — widgets refresh on a schedule set by iOS, not on demand.</p>
+<p>The Reaper reminder appears on your Lock Screen while a reminder is live and expires on its own.</p>
+
+<h2>Contact</h2>
+<p>Email <!--email_off--><a href="mailto:support@walkordie.app">support@walkordie.app</a><!--/email_off-->. Include your iPhone model and iOS version if you're reporting a problem — it makes a real difference to how fast it can be fixed.</p>
+<p>Privacy questions go to <!--email_off--><a href="mailto:privacy@walkordie.app">privacy@walkordie.app</a><!--/email_off-->.</p>
+
+<footer>
+  Walk or Die · <a href="../">walkordie.app</a> · <a href="../privacy/">Privacy Policy</a>
+</footer>
+
+</div>
+</body>
+</html>
