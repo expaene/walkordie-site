@@ -1,0 +1,13 @@
+server {
+    listen 80;
+    listen [::]:80;
+    server_name walkordie.app www.walkordie.app;
+
+    root /var/www/walkordie;
+    index index.html;
+
+    # Serves /privacy and /privacy/ from privacy/index.html
+    location / {
+        try_files $uri $uri/ $uri/index.html =404;
+    }
+}
